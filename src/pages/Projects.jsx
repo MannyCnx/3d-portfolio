@@ -15,7 +15,7 @@ const Projects = () => {
       setSelectedProject(project.link);
       setModalIsOpen(true);
     } else {
-      window.open(project.link, "_blank");
+      window.open(project.link, "_blank", "noopener,noreferrer");
     }
   };
 
