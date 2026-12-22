@@ -46,7 +46,9 @@ const Contact = () => {
       setIsLoading(false);
       setCurrentAnimation("idle");
       console.log(error);
-      showAlert({ show: true, text: "An error occurred. Please try again", type: "danger" })
+      // Show EmailJS's own reason (e.g. invalid key, empty recipient, blocked origin) to make failures easy to diagnose.
+      const reason = typeof error === "string" ? error : error?.text;
+      showAlert({ show: true, text: reason ? `An error occurred: ${reason}` : "An error occurred. Please try again", type: "danger" })
     });
   };
 
