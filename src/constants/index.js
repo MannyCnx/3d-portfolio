@@ -273,7 +273,7 @@ export const projects = [
     name: "Impressa",
     description:
       "AI-powered image processing SaaS platform. Built with Next.js, TypeScript, and MongoDB. Integrates Stripe for payments and Cloudinary for image transformations",
-    link: "https://github.com/MannyCnx/impressa",
+    link: "https://impressa.vercel.app/",
     isYoutube: false,
   },
   {
@@ -282,7 +282,7 @@ export const projects = [
     name: "mooZ",
     description:
       "A Full Stack Video Calling App made with Next.js 14, TypeScript, Tailwind CSS, shadcn/ui, Stream and Clerk.",
-    link: "https://github.com/MannyCnx/mooZ",
+    link: "https://mooz-seven.vercel.app/",
     isYoutube: false,
   },
 ];
