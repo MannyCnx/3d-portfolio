@@ -255,7 +255,7 @@ export const projects = [
     name: "Brainwave",
     description:
       "A modern and stylish UX/UI responsive landing page for a fictional AI chatbot. The page features sleek parallax effects, a bento box layout, and more. Made with React, JavaScript, and Tailwind CSS.",
-    link: "https://brainwave.manny-teto.com/",
+    link: "https://mannycnx.github.io/brainwave/",
     isYoutube: false,
   },
   {
@@ -264,7 +264,7 @@ export const projects = [
     name: "iPhone 15 Pro",
     description:
       "A responsive iPhone 15 Pro landing page with smooth animations and clean look. Made with React, Three.js (React Three Fiber), GSAP, and Tailwind CSS.",
-    link: "https://iphone.manny-teto.com/",
+    link: "https://mannycnx.github.io/iphone-15-pro/",
     isYoutube: false,
   },
   {
@@ -273,7 +273,7 @@ export const projects = [
     name: "Impressa",
     description:
       "AI-powered image processing SaaS platform. Built with Next.js, TypeScript, and MongoDB. Integrates Stripe for payments and Cloudinary for image transformations",
-    link: "https://impressa.manny-teto.com/",
+    link: "https://impressa.vercel.app/",
     isYoutube: false,
   },
   {
@@ -282,7 +282,7 @@ export const projects = [
     name: "mooZ",
     description:
       "A Full Stack Video Calling App made with Next.js 14, TypeScript, Tailwind CSS, shadcn/ui, Stream and Clerk.",
-    link: "https://mooz.manny-teto.com/",
+    link: "https://mooz-seven.vercel.app/",
     isYoutube: false,
   },
 ];
