@@ -212,7 +212,7 @@ export const socialLinks = [
   {
     name: "GitHub",
     iconUrl: github,
-    link: "https://github.com/mannyunchain3d",
+    link: "https://github.com/MannyCnx",
   },
   {
     name: "LinkedIn",
