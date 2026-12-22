@@ -1,4 +1,4 @@
-# Manny Tetopata, 3D portfolio
+# Manny, 3D portfolio
 
 (Original tutorial project from: https://www.jsmastery.pro/)
 
