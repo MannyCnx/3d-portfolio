@@ -222,7 +222,7 @@ export const socialLinks = [
   {
     name: "Twitter",
     iconUrl: twitter,
-    link: "https://twitter.com/mannyunchain3d",
+    link: "https://twitter.com/manny_cnx",
   },
   {
     name: "Copyright",
