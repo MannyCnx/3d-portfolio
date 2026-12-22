@@ -29,7 +29,6 @@ const Contact = () => {
         from_name: form.name,
         to_name: "Manny",
         from_email: form.email,
-        to_email: "manny.unchained@gmail.com",
         message: form.message
       },
       import.meta.env.VITE_APP_EMAILJS_PUBLIC_KEY,
