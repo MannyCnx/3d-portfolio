@@ -23,12 +23,12 @@ VITE_APP_EMAILJS_TEMPLATE_ID=...
 VITE_APP_EMAILJS_PUBLIC_KEY=...
 ```
 
-## Hosting (Cloudflare Pages)
+## Hosting (GitHub Pages)
 
-1. In Cloudflare, go to Workers & Pages, Create, Pages, Connect to Git, and pick this repository.
-2. Framework preset: Vite. Build command: `npm run build`. Output directory: `dist`.
-3. Add the three `VITE_APP_EMAILJS_*` values above as environment variables.
-4. Every push to `main` deploys automatically. Add the custom domain under the project's Custom domains tab.
+The site deploys to https://mannycnx.github.io/3d-portfolio/ with `.github/workflows/deploy.yml`.
+Every push to `main` builds and publishes it. You can also run the workflow by hand from the Actions tab.
 
-Routes like `/about` work without extra setup: Pages serves `index.html` for them because the site has no `404.html`.
-`.nvmrc` pins Node 22 for the build, and `public/_headers` lets browsers cache the hashed assets.
+- One-time setup: Settings, Pages, Source: **GitHub Actions**.
+- Contact form: add `VITE_APP_EMAILJS_SERVICE_ID`, `VITE_APP_EMAILJS_TEMPLATE_ID` and `VITE_APP_EMAILJS_PUBLIC_KEY` under Settings, Secrets and variables, Actions.
+- The build uses `--base=/3d-portfolio/`. With a custom domain, change that to `--base=/`.
+- `404.html` is a copy of `index.html`, so links like `/about` open the right page.
